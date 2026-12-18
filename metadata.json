@@ -1,0 +1,6 @@
+{
+  "name": "Weather Checker",
+  "description": "A clean, atmospheric weather forecasting app with live current conditions, interactive 24-hour trends, 7-day outlooks, GPS location, and city search powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
